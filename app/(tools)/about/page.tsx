@@ -17,9 +17,10 @@ export default function AboutPage() {
           About WhatAmIAI<span style={{ color: A }}>.com</span>
         </h1>
         <p style={{ fontSize: 15, lineHeight: 1.65, color: "#94a3b8", margin: "0 0 28px" }}>
-          WhatAmIAI is a set of short tools for thinking about how you decide, react, spend,
-          and use your time, your phone, and AI chat tools. They describe situations and habits,
-          never people.
+          WhatAmIAI helps you discover yourself, your family history and your family&rsquo;s story.
+          Short tools look at how you decide, react, spend, and use your time, your phone, and
+          AI chat tools, and describe situations and habits, never people. Family history pages
+          help you find records and keep a family tree.
         </p>
 
         <h2 style={{ fontSize: 17, fontWeight: 900, margin: "0 0 8px" }}>What you can do here</h2>
