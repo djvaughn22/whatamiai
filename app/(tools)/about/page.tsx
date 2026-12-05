@@ -57,11 +57,12 @@ export default function AboutPage() {
         </p>
 
         <p style={{ fontSize: 13, lineHeight: 1.7, color: "#64748b", margin: 0 }}>
-          WhatAmIAI is an{" "}
-          <a href="https://openmirrorllc.com" style={{ color: A, textDecoration: "none" }}>
+          We built it to help people discover where they come from and learn more about themselves.{" "}
+          Created by{" "}
+          <a href="https://openmirrorllc.com/about-open-mirror" style={{ color: A, textDecoration: "none" }}>
             Open Mirror LLC
-          </a>{" "}
-          project.
+          </a>
+          .
         </p>
 
         {/* The footer's Contact and Disclaimer links land on these two
